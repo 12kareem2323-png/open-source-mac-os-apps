@@ -233,6 +233,24 @@
       "title" : "AeroSpace"
     },
     {
+      "categories": [
+        "notes",
+        "productivity"
+      ],
+      "icon_url": "https://12kareem2323-png.github.io/aether-omni/assets/icon.png",
+      "languages": [
+        "swift",
+        "rust"
+      ],
+      "official_site": "https://12kareem2323-png.github.io/aether-omni/",
+      "repo_url": "https://github.com/12kareem2323-png/aether-omni",
+      "screenshots": [
+        "https://12kareem2323-png.github.io/aether-omni/assets/tutorial-poster.webp"
+      ],
+      "short_description": "A local Markdown notebook for notes, sketches and searching recordings.",
+      "title": "Aether Omni"
+    },
+    {
       "categories" : [
         "notes",
         "productivity"
